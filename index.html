@@ -593,6 +593,32 @@ footer .ft-top > div:first-child{
 <style>.wz-splash{display:none}</style>
 <link rel="stylesheet" href="assets/welcome.css?v=1"/>
 <style>.hero-wifi{display:inline-block;margin:.2rem 0 1.4rem;padding:.45rem 1rem;border:1px solid rgba(201,168,76,.55);color:#e8d5a3;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;border-radius:2px;background:rgba(10,22,40,.35)}:root{--vf-bg:var(--navy);--vf-accent:var(--gold);--vf-dark:var(--navy);--vf-fh:'Cormorant Garamond',serif;--vf-fb:inherit;--vf-r:0;}
+:root{--vf-bg:var(--navy);--vf-accent:var(--gold);--vf-dark:var(--navy);--vf-fh:'Cormorant Garamond',serif;--vf-fb:'Jost',sans-serif;--vf-r:2px;}
+.vfeat{background:var(--vf-bg);color:#fff;padding:5rem 4rem}
+.vfeat-inner{max-width:980px;margin:0 auto;display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:3.2rem;align-items:center}
+.vfeat-poster{position:relative;display:block;width:100%;aspect-ratio:540/781;border:0;padding:0;border-radius:22px;overflow:hidden;cursor:pointer;background:#000;box-shadow:0 24px 60px rgba(0,0,0,.4);font-family:inherit}
+.vfeat-poster img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}
+.vfeat-poster:hover img{transform:scale(1.04)}
+.vfeat-poster::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.45))}
+.vfeat-play{position:absolute;z-index:2;top:50%;left:50%;width:72px;height:72px;margin:-36px 0 0 -36px;border-radius:50%;background:var(--vf-accent);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.4);transition:transform .25s}
+.vfeat-play::before{content:'';border-style:solid;border-width:11px 0 11px 18px;border-color:transparent transparent transparent var(--vf-dark);margin-left:5px}
+.vfeat-poster:hover .vfeat-play{transform:scale(1.1)}
+.vfeat-eyebrow{font-family:var(--vf-fb);font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--vf-accent);font-weight:800;margin-bottom:.9rem}
+.vfeat-title{font-family:var(--vf-fh);font-size:clamp(1.9rem,4vw,3rem);font-weight:400;line-height:1.15;color:#fff;margin:0 0 1rem;text-transform:none;letter-spacing:0}
+.vfeat-title em{font-style:italic;color:var(--vf-accent)}
+.vfeat-text p.vfeat-lead{font-family:var(--vf-fb);font-size:1.02rem;line-height:1.75;color:rgba(255,255,255,.82);max-width:520px;margin:0}
+.vfeat-credit{font-family:var(--vf-fb);font-size:.78rem;color:rgba(255,255,255,.55);margin-top:1rem}
+.vfeat-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.vfeat-btn{display:inline-block;padding:.9rem 1.5rem;font-family:var(--vf-fb);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;font-weight:800;text-decoration:none;border-radius:var(--vf-r);background:var(--vf-accent);color:var(--vf-dark);border:1px solid var(--vf-accent)}
+.vfeat-btn.alt{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.vmodal{position:fixed;inset:0;z-index:100000;background:rgba(3,10,18,.93);display:none;align-items:center;justify-content:center;padding:1rem}
+.vmodal.open{display:flex}
+.vmodal-box{position:relative;width:min(420px,100%)}
+.vmodal video{width:100%;max-height:80vh;border-radius:16px;background:#000;display:block;object-fit:contain}
+.vmodal-close{position:absolute;top:-46px;right:0;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.1);color:#fff;font-size:1.4rem;line-height:1;cursor:pointer}
+.vmodal-sound{position:absolute;z-index:3;top:12px;left:12px;border:0;border-radius:999px;padding:.6rem 1rem;background:rgba(6,20,30,.8);color:#fff;font-weight:800;font-size:.85rem;cursor:pointer;font-family:inherit}
+.vmodal-sound.on{background:var(--vf-accent);color:var(--vf-dark)}
+@media(max-width:760px){.vfeat{padding:3.4rem 1.2rem}.vfeat-inner{grid-template-columns:1fr;gap:1.8rem}.vfeat-poster{max-width:320px;margin:0 auto}.vfeat-btn{flex:1;text-align:center}}
 </style></head>
 <body>
 <div class="wz-splash" aria-hidden="true">
@@ -690,6 +716,14 @@ footer .ft-top > div:first-child{
 <div class="intro-stat-label">TripAdvisor</div>
 </div>
 </div>
+<section class="vfeat" id="vlog" aria-labelledby="vlog-title">
+<div class="vfeat-inner">
+<button class="vfeat-poster" type="button" data-video="assets/videos/vlog-manga.mp4" aria-label="Lancer la vidéo"><img src="assets/images/poster-vlog-manga.webp" alt="" width="540" height="781" loading="lazy" decoding="async"><span class="vfeat-play"></span></button>
+<div class="vfeat-text"><p class="vfeat-eyebrow">En vidéo</p><h2 class="vfeat-title" id="vlog-title">Découvrez l’hôtel <em>en quelques secondes</em></h2>
+<p class="vfeat-lead">Vue du ciel, escalier, chambres : un aperçu de Manga Beach Hôtel, tourné sur place.</p>
+<p class="vfeat-credit">Vidéo : Tikih Ranjisoa</p>
+<div class="vfeat-actions"><a class="vfeat-btn" href="reservation.html?type=hotel">Réserver</a><a class="vfeat-btn alt" href="chambres.html">Voir les chambres</a></div></div>
+</div></section>
 <!-- CHAMBRES -->
 <section class="section rooms-section">
 <div class="rooms-header">
@@ -1031,6 +1065,21 @@ footer .ft-top > div:first-child{
 </script>
 <script src="assets/welcome.js?v=1" defer></script>
 
+<div class="vmodal" id="vmodal" role="dialog" aria-modal="true" aria-label="Lecteur vidéo">
+<div class="vmodal-box"><button class="vmodal-close" id="vclose" type="button" aria-label="Fermer la vidéo">×</button>
+<button class="vmodal-sound" id="vsound" type="button">🔇 Activer le son</button>
+<video id="vplayer" playsinline controls preload="none" loop muted></video></div></div>
+<script>
+(function(){var m=document.getElementById('vmodal'),v=document.getElementById('vplayer'),sb=document.getElementById('vsound');if(!m||!v)return;
+function snd(){sb.textContent=v.muted?'🔇 Activer le son':'🔊 Couper le son';sb.classList.toggle('on',!v.muted)}
+function open(src){v.muted=true;v.src=src;m.classList.add('open');snd();var p=v.play();if(p&&p.catch)p.catch(function(){})}
+function close(){m.classList.remove('open');v.pause();v.removeAttribute('src');v.load()}
+document.querySelectorAll('[data-video]').forEach(function(b){b.addEventListener('click',function(){open(b.getAttribute('data-video'))})});
+sb.addEventListener('click',function(){v.muted=!v.muted;snd()});
+document.getElementById('vclose').addEventListener('click',close);
+m.addEventListener('click',function(e){if(e.target===m)close()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.classList.contains('open'))close()});})();
+</script>
 </body>
 </html>
 <section class="conversion-panel">
