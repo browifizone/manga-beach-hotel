@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><title>Photo Gallery | Manga Beach Hotel Maroantsetra</title><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&amp;family=Jost:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/><style>
+:root{--navy:#0a1628;--navy-mid:#112240;--navy-light:#1a3a5c;--gold:#c9a84c;--gold-light:#e8d5a3;--gold-pale:#f5ecd7;--cream:#faf7f2;--cream-dark:#f0ead8;--white:#fff;--muted:#6b7a8d;--text:#1a2332;--border:rgba(201,168,76,.22);--shadow:0 28px 80px rgba(10,22,40,.14)}*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:'Jost',sans-serif;background:var(--cream);color:var(--text);overflow-x:hidden}a{text-decoration:none;color:inherit}img{display:block;width:100%;height:100%;object-fit:cover}nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:1.2rem 4rem;background:rgba(10,22,40,.18);transition:.35s}nav.scrolled{background:rgba(10,22,40,.97);padding:.8rem 4rem;box-shadow:0 4px 24px rgba(0,0,0,.3)}.nav-logo{display:flex;align-items:center;gap:.8rem}.nav-logo-icon{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold-light));display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;color:var(--navy);font-weight:600}.nav-logo-text{font-family:'Cormorant Garamond',serif;display:flex;flex-direction:column;gap:.2rem;position:relative;padding-left:1rem}.nav-logo-text:before{content:'';position:absolute;left:0;top:.2rem;bottom:.2rem;width:1px;background:linear-gradient(to bottom,transparent,var(--gold),transparent);opacity:.9}.nav-logo-text strong{display:block;color:#fff;font-size:1.18rem;letter-spacing:.12em;text-transform:uppercase;line-height:1}.nav-logo-text span{font-family:'Jost',sans-serif;font-size:.56rem;letter-spacing:.34em;text-transform:uppercase;color:var(--gold-light);font-weight:400;line-height:1.2}.nav-links{display:flex;gap:2.5rem}.nav-links a{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.8);font-weight:500;position:relative}.nav-links a:after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:1px;background:var(--gold);transition:.3s}.nav-links a:hover,.nav-links a.active{color:var(--gold-light)}.nav-links a:hover:after,.nav-links a.active:after{width:100%}.nav-cta,.btn-primary{background:var(--gold);color:var(--navy);padding:.8rem 1.8rem;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;display:inline-block;transition:.25s}.nav-cta:hover,.btn-primary:hover{background:var(--gold-light);transform:translateY(-2px)}.btn-outline{border:1px solid rgba(255,255,255,.45);color:#fff;padding:.8rem 1.8rem;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;display:inline-block;transition:.25s}.btn-outline:hover{border-color:var(--gold);color:var(--gold-light)}.hamburger{display:none;flex-direction:column;gap:5px;background:none;border:0;cursor:pointer}.hamburger span{width:24px;height:2px;background:#fff;display:block;transition:.3s}.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}.hamburger.open span:nth-child(2){opacity:0}.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}.mobile-menu{display:none;position:fixed;inset:0;background:var(--navy);z-index:150;flex-direction:column;align-items:center;justify-content:center;gap:2.4rem}.mobile-menu.open{display:flex}.mobile-menu a{font-family:'Cormorant Garamond',serif;font-size:2rem;color:white}.mobile-menu a.active{color:var(--gold-light)}.mobile-menu .mob-cta{font-family:'Jost',sans-serif;background:var(--gold);color:var(--navy);padding:.8rem 2.4rem;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase}.page-hero{min-height:68vh;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden;background:linear-gradient(145deg,#0a1628,#1a3a5c 55%,#0a1628)}.page-hero:before{content:'';position:absolute;inset:0;background:var(--hero-img,linear-gradient(145deg,#0a1628,#1a3a5c)) center/cover no-repeat;opacity:.26;mix-blend-mode:luminosity}.page-hero:after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,rgba(10,22,40,.25),rgba(10,22,40,.9))}.hero-inner{position:relative;z-index:2;padding:8rem 2rem 4rem}.eyebrow,.section-label{font-size:.62rem;letter-spacing:.35em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:1rem}.page-title{font-family:'Cormorant Garamond',serif;color:#fff;font-size:clamp(3rem,7vw,5rem);font-weight:300;line-height:1.05}.page-title em,.section-title em{font-style:italic;color:var(--gold-light)}.hero-sub{font-family:'Cormorant Garamond',serif;color:rgba(255,255,255,.72);font-size:1.25rem;font-style:italic;max-width:720px;margin:1.4rem auto 2.2rem;line-height:1.7}.section{padding:6rem 4rem}.section-title{font-family:'Cormorant Garamond',serif;font-size:clamp(2.1rem,4vw,3.2rem);font-weight:300;color:var(--navy);line-height:1.18;margin-bottom:1rem}.section-sub{color:var(--muted);font-size:.9rem;line-height:1.8;max-width:620px}.split{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}.feature-card,.contact-card,.dish-card{background:#fff;padding:2rem;border-top:2px solid var(--gold);box-shadow:var(--shadow)}.feature-icon{font-size:2rem;margin-bottom:1rem}.feature-card h3,.contact-card h3,.dish-card h3{font-family:'Cormorant Garamond',serif;font-size:1.55rem;font-weight:400;color:var(--navy);margin-bottom:.7rem}.feature-card p,.contact-card p,.dish-card p{font-size:.84rem;line-height:1.75;color:var(--muted)}.dark-band{background:var(--navy);color:#fff;position:relative;overflow:hidden}.dark-band .section-title{color:#fff}.dark-band .section-sub{color:rgba(255,255,255,.55)}.gold-band{background:var(--gold);padding:2.8rem 4rem;text-align:center;color:var(--navy)}.gold-band h2{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:400}.cta-section{background:var(--navy-mid);padding:5rem 4rem;display:flex;justify-content:space-between;align-items:center;gap:2rem;overflow:hidden}.cta-title{font-family:'Cormorant Garamond',serif;color:#fff;font-size:2.4rem;font-weight:300;line-height:1.15}.cta-sub{color:rgba(255,255,255,.5);font-size:.85rem;margin-top:.8rem}.cta-actions{display:flex;gap:1rem;flex-wrap:wrap}footer{background:var(--navy)}.ft-top{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;padding:4rem 4rem 3rem;border-bottom:1px solid rgba(201,168,76,.1)}.ft-brand-name{font-family:'Cormorant Garamond',serif;font-size:1.55rem;color:#fff;margin-bottom:.55rem;line-height:1.08;letter-spacing:.08em;text-transform:uppercase}.ft-brand-name span{display:block;color:var(--gold-light);font-family:'Jost',sans-serif;font-size:.58rem;letter-spacing:.34em;text-transform:uppercase;margin-top:.45rem;font-weight:500}.ft-brand-loc{font-size:.66rem;letter-spacing:.28em;text-transform:uppercase;color:rgba(255,255,255,.35);margin-bottom:1.2rem}.ft-brand-desc,.ft-contact-item span,.ft-links-list a{font-size:.82rem;color:rgba(255,255,255,.45);line-height:1.7}.ft-col-title{font-size:.62rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:1.2rem}.ft-links-list{display:flex;flex-direction:column;gap:.7rem}.ft-contact-item{display:flex;gap:.7rem;margin-bottom:.8rem}.ft-bottom{padding:1.5rem 4rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}.ft-copy,.ft-bottom-links a{font-size:.72rem;color:rgba(255,255,255,.25)}.ft-bottom-links{display:flex;gap:1.5rem}@media(max-width:900px){nav,nav.scrolled{padding:1rem 1.5rem}.nav-links,.nav-cta{display:none}.hamburger{display:flex}.section{padding:4rem 1.5rem}.split,.card-grid{grid-template-columns:1fr}.cta-section{padding:3.5rem 1.5rem;flex-direction:column;text-align:center}.cta-actions{justify-content:center}.ft-top{grid-template-columns:1fr 1fr;padding:3rem 1.5rem}.ft-bottom{padding:1.5rem;justify-content:center;text-align:center}.gold-band{padding:2.3rem 1.5rem}}@media(max-width:520px){.ft-top{grid-template-columns:1fr}.page-hero{min-height:62vh}.hero-inner{padding-top:7rem}.cta-actions{flex-direction:column}.btn-primary,.btn-outline{width:100%;text-align:center}}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:.8rem}.gallery-card{position:relative;overflow:hidden;background:var(--navy);transition:opacity .25s ease,transform .25s ease}.gallery-card.big{grid-column:span 2;grid-row:span 2}.gallery-card.wide{grid-column:span 2}.gallery-card img{transition:.6s;opacity:.86}.gallery-card:hover img{transform:scale(1.05);opacity:.65}.gallery-card.is-hidden{display:none}.gallery-label{position:absolute;left:1.2rem;bottom:1.2rem;color:#fff}.gallery-label span{display:block;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}.gallery-label strong{font-family:'Cormorant Garamond',serif;font-size:1.55rem;font-weight:400}.filters{display:flex;gap:.7rem;flex-wrap:wrap;margin:2.4rem 0}.filter{border:1px solid var(--border);padding:.65rem 1rem;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--navy);background:#fff;cursor:pointer;font-family:inherit;transition:.25s}.filter:hover{border-color:var(--gold);color:var(--gold)}.filter.active{background:var(--gold);border-color:var(--gold)}.gallery-empty{display:none;padding:1.2rem 1.4rem;border:1px solid var(--border);background:#fff;color:var(--muted);font-size:.84rem;line-height:1.7}.gallery-empty.show{display:block}@media(max-width:900px){.gallery-grid{grid-template-columns:1fr 1fr}.gallery-card.big,.gallery-card.wide{grid-column:span 2}}@media(max-width:520px){.gallery-grid{grid-template-columns:1fr}.gallery-card.big,.gallery-card.wide{grid-column:auto;grid-row:auto}}
+}
+
+
+.nav-logo-mark{width:58px;height:58px;object-fit:contain;display:block;flex-shrink:0;filter:drop-shadow(0 8px 18px rgba(0,0,0,.22));}
+.ft-brand-logo{width:140px;max-width:100%;height:auto;display:block;object-fit:contain;margin:0 0 1rem 0;filter:drop-shadow(0 10px 24px rgba(0,0,0,.18));}
+@media(max-width:900px){.nav-logo-mark{width:52px;height:52px}.ft-brand-logo{width:120px}}
+
+
+.lightbox{position:fixed;inset:0;background:rgba(10,22,40,.94);display:none;align-items:center;justify-content:center;padding:2rem;z-index:300}
+.lightbox.open{display:flex}
+.lightbox-dialog{max-width:1100px;width:min(100%,1100px);position:relative}
+.lightbox-close{position:absolute;top:-.8rem;right:-.8rem;width:42px;height:42px;border:none;border-radius:50%;background:rgba(255,255,255,.12);color:#fff;font-size:1.4rem;cursor:pointer}
+.lightbox-img{width:100%;max-height:78vh;object-fit:contain;background:#07111f;border:1px solid rgba(255,255,255,.08)}
+.lightbox-caption{color:#fff;margin-top:1rem;text-align:center;font-size:.92rem;line-height:1.6}
+.gallery-card{cursor:zoom-in}
+
+
+/* Ecosystem navigation final fixed */
+.ecosystem-nav{
+position:relative;
+z-index:9999;
+display:flex;
+justify-content:center;
+align-items:center;
+gap:.65rem;
+flex-wrap:wrap;
+padding:.62rem 1rem;
+background:#041018;
+color:#fff;
+font-family:Arial,sans-serif;
+font-size:.88rem;
+line-height:1.2;
+border-bottom:1px solid rgba(255,255,255,.12)
+}
+.ecosystem-nav a{
+display:inline-flex;
+align-items:center;
+gap:.35rem;
+padding:.45rem .75rem;
+border-radius:999px;
+color:rgba(255,255,255,.86);
+text-decoration:none;
+font-weight:800;
+border:1px solid transparent;
+transition:.2s
+}
+.ecosystem-nav a:hover{background:rgba(255,255,255,.10);color:#fff}
+.ecosystem-nav a.active{background:#f0c36d;color:#061923;border-color:#f0c36d}
+@media(max-width:720px){
+.ecosystem-nav{justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap;padding:.58rem .8rem}
+.ecosystem-nav a{white-space:nowrap;font-size:.82rem}
+}
+
+
+/* Manga Beach clean logo integration */
+.nav-logo{
+  display:flex!important;
+  align-items:center!important;
+  gap:.85rem!important;
+}
+.manga-clean-nav-logo{
+  width:72px;
+  height:56px;
+  object-fit:contain;
+  display:block;
+  border-radius:16px;
+  background:linear-gradient(145deg,#fffdf9,#f7f1e7);
+  padding:5px;
+  border:1px solid rgba(201,168,76,.22);
+  box-shadow:0 12px 28px rgba(0,0,0,.16), inset 0 1px 0 rgba(255,255,255,.92);
+  flex-shrink:0;
+}
+.manga-clean-footer-logo{
+  width:165px;
+  max-width:100%;
+  object-fit:contain;
+  display:block;
+  border-radius:22px;
+  background:linear-gradient(145deg,#fffdf9,#f7f1e7);
+  padding:.55rem;
+  border:1px solid rgba(201,168,76,.20);
+  box-shadow:0 14px 30px rgba(0,0,0,.14), inset 0 1px 0 rgba(255,255,255,.92);
+  margin:0 0 1rem 0;
+}
+footer .ft-top > div:first-child{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+}
+@media(max-width:900px){
+  .manga-clean-nav-logo{
+    width:62px;
+    height:50px;
+    border-radius:14px;
+  }
+  .manga-clean-footer-logo{
+    width:145px;
+    border-radius:18px;
+  }
+}
+
+</style><meta content="Discover the atmosphere of Manga Beach Hotel Maroantsetra in pictures: hotel, rooms, restaurant, nature and experiences around Masoala." name="description"/><meta content="Manga Beach gallery, hotel photos Maroantsetra, Masoala, Antongil Bay" name="keywords"/><meta content="index, follow" name="robots"/><meta content="Photo Gallery | Manga Beach Hotel Maroantsetra" property="og:title"/><meta content="Discover the atmosphere of Manga Beach Hotel Maroantsetra in pictures: hotel, rooms, restaurant, nature and experiences around Masoala." property="og:description"/>  <link rel="icon" href="/favicon.ico?v=logo-20260605">
+  <link rel="apple-touch-icon" href="/assets/manga-beach-icon-512.png?v=logo-20260605">
+<link rel="canonical" href="https://mangabeach-madagascar.mg/en/galerie.html"/><link rel="alternate" hreflang="fr" href="https://mangabeach-madagascar.mg/galerie.html"/><link rel="alternate" hreflang="en" href="https://mangabeach-madagascar.mg/en/galerie.html"/><link rel="alternate" hreflang="x-default" href="https://mangabeach-madagascar.mg/galerie.html"/><link rel="stylesheet" href="/assets/lang.css?v=1"/>
+<meta property="og:type" content="website"/><meta property="og:url" content="https://mangabeach-madagascar.mg/en/galerie.html"/><meta property="og:locale" content="en_GB"/><meta property="og:locale:alternate" content="fr_FR"/><meta property="og:site_name" content="Manga Beach Hotel"/><meta property="og:locale" content="fr_FR"/>
+<meta property="og:image" content="https://mangabeach-madagascar.mg/assets/hero.jpg"/><meta property="og:image:alt" content="Photo Gallery — Manga Beach Hotel Maroantsetra"/>
+<meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Photo Gallery | Manga Beach Hotel Maroantsetra"/><meta name="twitter:description" content="Discover the atmosphere of Manga Beach Hotel Maroantsetra in pictures: hotel, rooms, restaurant, nature and experiences around Masoala."/><meta name="twitter:image" content="https://mangabeach-madagascar.mg/assets/hero.jpg"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ImageGallery", "@id": "https://mangabeach-madagascar.mg/en/galerie.html#webpage", "url": "https://mangabeach-madagascar.mg/en/galerie.html", "name": "Photo Gallery | Manga Beach Hotel Maroantsetra", "description": "Discover the atmosphere of Manga Beach Hotel Maroantsetra in pictures: hotel, rooms, restaurant, nature and experiences around Masoala.", "isPartOf": {"@id": "https://mangabeach-madagascar.mg/#website"}, "about": {"@id": "https://mangabeach-madagascar.mg/#hotel"}, "primaryImageOfPage": "https://mangabeach-madagascar.mg/assets/hero.jpg", "inLanguage": "en"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mangabeach-madagascar.mg/en"}, {"@type": "ListItem", "position": 2, "name": "Photo Gallery", "item": "https://mangabeach-madagascar.mg/en/galerie.html"}]}]}</script>
+<script>try{if(sessionStorage.getItem("wz_splash"))document.documentElement.classList.add("wz-skip")}catch(e){}</script>
+<link rel="stylesheet" href="/assets/welcome.css?v=1"/>
+<style id="pv-icons">.ic{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:-.18em}.intro-icon .ic,.spec-icon .ic,.amenity-icon .ic{width:26px;height:26px;stroke-width:1.5}.ecosystem-nav .ic{width:1em;height:1em}</style><style id="pv-icons2">.discover-hl-icon .ic,.quick-icon .ic,.pv-trust-icon .ic{width:28px;height:28px;stroke-width:1.5}.ft-contact-item .ic{width:1.05em;height:1.05em}</style><script async src="https://www.googletagmanager.com/gtag/js?id=G-RJ4X2921PV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-RJ4X2921PV");</script>
+</head><body>
+
+<div class="ecosystem-nav" aria-label="Masoala ecosystem navigation">
+<a href="https://masoala-experiences.com/en"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg> Masoala Experiences</a>
+<a href="https://mangabeach-madagascar.mg/en" class="active"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></svg> Manga Beach</a>
+<a href="https://lodge-paradisevalley.com/en"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg> Paradise Valley</a>
+<a href="https://mangabeachfishing-masoala.com/en"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 12c.94-3.46 4.94-6 8.5-6 3.56 0 6.06 2.54 7 6-.94 3.47-3.44 6-7 6s-7.56-2.53-8.5-6Z"/><path d="M18 12v.5"/><path d="M7 10.67C7 8 5.58 5.97 2.73 5.5c-1 1.5-1 5 .23 6.5-1.24 1.5-1.24 5-.23 6.5C5.58 18.03 7 16 7 13.33"/></svg> Sport Fishing</a>
+</div>
+
+
+
+<div class="mobile-menu" id="mobile-menu"><a class="" href="/en">Home</a><a class="" href="/en/chambres.html">Rooms</a><a class="" href="/en/restaurant.html">Restaurant</a><a class="active" href="/en/galerie.html">Gallery</a><a class="mob-cta" href="/en/reservation.html">Book</a></div><nav id="navbar"><a class="nav-logo" href="/en"><img class="manga-clean-nav-logo" src="/assets/manga-beach-logo-nav.webp?v=logo-20260605" alt="Manga Beach Hotel logo"><div class="nav-logo-text"><strong>Manga Beach</strong><span>Hotel Maroantsetra</span></div></a><div class="nav-links"><a class="" href="/en">Home</a><a class="" href="/en/chambres.html">Rooms</a><a class="" href="/en/restaurant.html">Restaurant</a><a class="active" href="/en/galerie.html">Gallery</a></div><div class="nav-right"><div class="lang-sw" role="group" aria-label="Langue / Language"><a href="/galerie.html" hreflang="fr" lang="fr"><svg class="fl" viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></svg><span>FR</span></a><a class="on" aria-current="true" href="/en/galerie.html" hreflang="en" lang="en"><svg class="fl" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#C8102E" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="13"/><path d="M30 0V40M0 20H60" stroke="#C8102E" stroke-width="7"/></svg><span>EN</span></a></div><a class="nav-cta" href="/en/reservation.html">Book</a></div><button aria-expanded="false" aria-label="Menu" class="hamburger" id="hamburger"><span></span><span></span><span></span></button></nav><section class="page-hero" style="--hero-img:url('/assets/photos/manga-drone-riviere.webp')"><div class="hero-inner"><div class="eyebrow">Images · Hotel · Nature</div><h1 class="page-title">Photo <em>gallery</em></h1><p class="hero-sub">Discover the atmosphere of Manga Beach Hotel Maroantsetra, its rooms, its restaurant and the landscapes of Maroantsetra.</p></div></section><section class="section"><div><div class="section-label">Discover in pictures</div><h2 class="section-title">A glimpse of your next <em>stay</em></h2><p class="section-sub">Discover the rooms, the restaurant and the landscapes around Manga Beach Hotel in Maroantsetra.</p></div><div aria-label="Gallery filters" class="filters"><button class="filter active" data-filter="all" type="button">All</button><button class="filter" data-filter="hotel" type="button">Hotel</button><button class="filter" data-filter="aerien" type="button">Aerial views</button><button class="filter" data-filter="chambres" type="button">Rooms</button><button class="filter" data-filter="restaurant" type="button">Restaurant</button><button class="filter" data-filter="nature" type="button">Nature</button></div><div class="gallery-grid" id="galleryGrid">
+<div class="gallery-card big" data-category="hotel"><img alt="Front facade of Manga Beach Hotel in Maroantsetra" src="/assets/photos/manga-facade-face.webp" loading="lazy" decoding="async"/></div>
+<div class="gallery-card" data-category="hotel"><img alt="Manga Beach Hotel sign" src="/assets/photos/manga-enseigne.webp" loading="lazy" decoding="async"/></div>
+<div class="gallery-card" data-category="hotel"><img alt="Entrance and reception of Manga Beach Hotel" src="/assets/photos/manga-entree.webp" loading="lazy" decoding="async"/></div>
+<div class="gallery-card" data-category="hotel"><img alt="Facade of Manga Beach Hotel seen from an angle" src="/assets/photos/manga-facade-oblique.webp" loading="lazy" decoding="async"/></div>
+<div class="gallery-card" data-category="hotel"><img alt="Balcony and arcades of the hotel" src="/assets/photos/manga-balcon-arcades.webp" loading="lazy" decoding="async"/></div>
+<div class="gallery-card wide" data-category="hotel"><img alt="Manga Beach Hotel seen from the beach" src="/assets/photos/manga-cote-plage.webp" loading="lazy" decoding="async"/></div>
+<div class="gallery-card" data-category="hotel"><img alt="Garden side of the hotel" src="/assets/photos/manga-jardin.webp" loading="lazy" decoding="async"/></div>
+<div class="gallery-card" data-category="hotel"><img alt="Volcanic stone bathroom" src="/assets/photos/manga-pierre-volcanique.webp" loading="lazy" decoding="async"/></div>
+<div class="gallery-card big" data-category="aerien"><img alt="Aerial view of the hotel by the river" src="/assets/photos/manga-drone-riviere.webp" loading="lazy" decoding="async"/></div>
+<div class="gallery-card" data-category="aerien"><img alt="Wide aerial view of Maroantsetra" src="/assets/photos/manga-drone-large.webp" loading="lazy" decoding="async"/></div>
+<div class="gallery-card" data-category="aerien"><img alt="Oblique aerial view of the hotel and restaurant" src="/assets/photos/manga-drone-oblique.webp" loading="lazy" decoding="async"/></div>
+<div class="gallery-card" data-category="aerien"><img alt="Close aerial view of the hotel" src="/assets/photos/manga-drone-pres.webp" loading="lazy" decoding="async"/></div>
+<div class="gallery-card" data-category="aerien"><img alt="Overhead aerial view of the hotel" src="/assets/photos/manga-drone-vertical.webp" loading="lazy" decoding="async"/></div>
+<div class="gallery-card" data-category="hotel"><img alt="Wooden staircase of the hotel" src="/assets/photos/manga-escalier.webp" loading="lazy" decoding="async"/></div>
+<div class="gallery-card" data-category="hotel"><img alt="Mezzanine with rattan chandelier" src="/assets/photos/manga-mezzanine.webp" loading="lazy" decoding="async"/></div>
+<div class="gallery-card" data-category="chambres"><img alt="Room with river view" src="/assets/photos/manga-chambre-vue.webp" loading="lazy" decoding="async"/></div>
+<div class="gallery-card" data-category="chambres"><img alt="Canopy bed with mosquito net" src="/assets/photos/manga-chambre-baldaquin.webp" loading="lazy" decoding="async"/></div>
+<div class="gallery-card wide" data-category="chambres"><img alt="Room with picture window and balcony" src="/assets/photos/manga-chambre-baie.webp" loading="lazy" decoding="async"/></div>
+<div class="gallery-card" data-category="chambres"><img alt="Desk area in a room" src="/assets/photos/manga-chambre-bureau.webp" loading="lazy" decoding="async"/></div>
+<div class="gallery-card" data-category="chambres"><img alt="King-size bed and mosquito net" src="/assets/photos/manga-chambre-vertical.webp" loading="lazy" decoding="async"/></div>
+<div class="gallery-card" data-category="chambres"><img alt="Premium room" src="/assets/chambre-premium.jpg" loading="lazy" decoding="async"/></div>
+<div class="gallery-card" data-category="chambres"><img alt="Double room with desk" src="/assets/chambre-confort.jpg" loading="lazy" decoding="async"/></div>
+<div class="gallery-card wide" data-category="chambres"><img alt="Double room with balcony" src="/assets/chambre-double.jpg" loading="lazy" decoding="async"/></div>
+<div class="gallery-card" data-category="chambres"><img alt="Family room" src="/assets/chambre-familiale.jpg" loading="lazy" decoding="async"/></div>
+<div class="gallery-card" data-category="restaurant"><img alt="Restaurant dining room" src="/assets/restaurant-main.jpg" loading="lazy" decoding="async"/></div>
+<div class="gallery-card" data-category="restaurant"><img alt="Fresh starter" src="/assets/restaurant-2.jpg" loading="lazy" decoding="async"/></div>
+<div class="gallery-card" data-category="restaurant"><img alt="Main course" src="/assets/restaurant-3.jpg" loading="lazy" decoding="async"/></div>
+<div class="gallery-card" data-category="nature"><img alt="Masoala forest and coast" src="/assets/masoala.jpg" loading="lazy" decoding="async"/></div>
+<div class="gallery-card wide" data-category="nature"><img alt="Humpback whale" src="/assets/baleines.jpg" loading="lazy" decoding="async"/></div>
+<div class="gallery-card" data-category="nature"><img alt="Sport fishing in Masoala" src="/assets/peche.jpg" loading="lazy" decoding="async"/></div>
+</div><div class="gallery-empty" id="galleryEmpty">No images in this category yet.</div></section><section class="cta-section"><div><div class="eyebrow">Booking</div><h2 class="cta-title">Do these images make you<br/>want to stay with us?</h2><p class="cta-sub">Book your room or contact us to organise your stay.</p></div><div class="cta-actions"><a class="btn-primary" href="/en/reservation.html">Book your room</a><a class="btn-outline" href="/en/reservation.html">Contact us</a></div></section><div aria-hidden="true" class="lightbox" id="lightbox"><div class="lightbox-dialog"><button aria-label="Close" class="lightbox-close" id="lightboxClose">×</button><img alt="Enlarged view" class="lightbox-img" id="lightboxImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"/><div class="lightbox-caption" id="lightboxCaption"></div></div></div><footer><div class="ft-top"><div>
+<img class="manga-clean-footer-logo" src="/assets/manga-beach-logo-footer.webp?v=logo-20260605" alt="Manga Beach Hotel logo" loading="lazy" decoding="async"><div class="ft-brand-name">Manga Beach<span>Hotel Maroantsetra</span></div><div class="ft-brand-loc">Maroantsetra · Madagascar</div><p class="ft-brand-desc">Hotel and restaurant in the heart of Antongil Bay, gateway to Masoala National Park.</p></div><div><div class="ft-col-title">Navigation</div><div class="ft-links-list"><a href="/en">Home</a><a href="/en/chambres.html">Rooms</a><a href="/en/restaurant.html">Restaurant</a><a href="/en/galerie.html">Gallery</a><a href="/en/reservation.html">Booking &amp; Enquiry</a></div></div><div><div class="ft-col-title">Services</div><div class="ft-links-list"><a href="/en/reservation.html">Sport fishing</a><a href="/en/reservation.html">Whale watching</a><a href="/en/reservation.html">Masoala Park</a><a href="/en/reservation.html">Transfers</a><a href="/en/restaurant.html">Restaurant</a></div></div><div><div class="ft-col-title">Contact</div><div class="ft-contact-item"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg></span><span>R1 011 Androkaroka<br/>PO Box 73 Maroantsetra</span></div><div class="ft-contact-item"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg></span><span>mangabeach.hotel@yahoo.com</span></div><div class="ft-contact-item"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg></span><span>+261 32 54 795 04<br/>+261 34 07 019 77</span></div></div></div><div class="ft-bottom"><div class="ft-copy">© 2026 Manga Beach Hotel Maroantsetra. All rights reserved.</div><div class="ft-bottom-links"><a href="#">Legal notice</a><a href="#">Privacy</a></div></div></footer><script>const navbar=document.getElementById('navbar');window.addEventListener('scroll',()=>navbar.classList.toggle('scrolled',window.scrollY>60));const hamburger=document.getElementById('hamburger'),mobileMenu=document.getElementById('mobile-menu');hamburger.addEventListener('click',()=>{hamburger.classList.toggle('open');mobileMenu.classList.toggle('open');hamburger.setAttribute('aria-expanded',mobileMenu.classList.contains('open'));document.body.style.overflow=mobileMenu.classList.contains('open')?'hidden':''});mobileMenu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{hamburger.classList.remove('open');mobileMenu.classList.remove('open');document.body.style.overflow=''}));const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.style.opacity='1';e.target.style.transform='translateY(0)'}}),{threshold:.12});document.querySelectorAll('.feature-card,.gallery-card,.info-card,.dish-card,.contact-card').forEach(el=>{el.style.opacity='0';el.style.transform='translateY(20px)';el.style.transition='opacity .65s,transform .65s';obs.observe(el)});
+const lightbox=document.getElementById('lightbox');
+if(lightbox){
+  const lightboxImg=document.getElementById('lightboxImg');
+  const lightboxCaption=document.getElementById('lightboxCaption');
+  const closeLightbox=()=>{lightbox.classList.remove('open');document.body.style.overflow='';};
+  document.getElementById('lightboxClose').addEventListener('click',closeLightbox);
+  lightbox.addEventListener('click',e=>{if(e.target===lightbox)closeLightbox();});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&lightbox.classList.contains('open'))closeLightbox();});
+  document.querySelectorAll('.gallery-card img').forEach(img=>{
+    img.addEventListener('click',()=>{
+      lightboxImg.src=img.getAttribute('src');
+      lightboxImg.alt=img.getAttribute('alt')||'Photo Manga Beach';
+      const label=img.closest('.gallery-card')?.querySelector('.gallery-label');
+      lightboxCaption.textContent='';
+      lightbox.classList.add('open');
+      document.body.style.overflow='hidden';
+    });
+  });
+}
+
+
+const filterButtons=document.querySelectorAll('.filter');
+const galleryCards=document.querySelectorAll('.gallery-card[data-category]');
+const galleryEmpty=document.getElementById('galleryEmpty');
+if(filterButtons.length&&galleryCards.length){
+  const applyFilter=(filter)=>{
+    let visible=0;
+    galleryCards.forEach(card=>{
+      const match = filter==='all' || card.dataset.category===filter;
+      card.classList.toggle('is-hidden', !match);
+      if(match) visible++;
+    });
+    filterButtons.forEach(btn=>btn.classList.toggle('active', btn.dataset.filter===filter));
+    if(galleryEmpty) galleryEmpty.classList.toggle('show', visible===0);
+  };
+  filterButtons.forEach(btn=>btn.addEventListener('click',()=>applyFilter(btn.dataset.filter)));
+  applyFilter('all');
+}
+
+</script><script src="/assets/welcome-en.js?v=1" defer></script>
+<script defer src="/assets/track.js"></script>
+</body></html>
